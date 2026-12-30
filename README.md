@@ -1,6 +1,8 @@
-# 호무드라 스토리 번역 데이터
+# 호무드라 공개 데이터
 
 호무드라 PC판은 [bundle.json](bundle.json)을, 모바일판은 [pack.sqlite3](pack.sqlite3)을 사용합니다. 두 파일에는 같은 회차의 일본어 대본과 한국어 번역이 들어 있습니다. [공식 아이콘과 초상화](https://github.com/ranchou-dev/homudora-images)는 별도로 제공합니다.
+
+[도감](catalog.json)과 [전투 효과](battle.json)는 출시한 키오쿠만 포함합니다. 검수하지 않은 전투 효과는 숨깁니다. [파일 목록](manifest.json)에 영어 자료가 있으면 같은 버전의 번들과 함께 사용하세요. 새 영어 자료가 검증을 통과하지 못하면 이전에 검증한 영어 파일을 유지합니다.
 
 ## 출처와 가공 내역
 
