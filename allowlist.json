@@ -1,0 +1,29 @@
+{
+  "static_release_endpoints": [
+    "https://raw.githubusercontent.com/ranchou-dev/homudora-data/main/bundle.json"
+  ],
+  "local_user_fetch_endpoints": [],
+  "authors": [
+    {
+      "author": "남쪽의강",
+      "source_url_prefix": "https://arca.live/b/madomagi/",
+      "status": "approved"
+    },
+    {
+      "author": "rocmoc",
+      "source_url_prefix": "https://arca.live/b/madomagi/",
+      "status": "approved"
+    },
+    {
+      "author": "아나나스",
+      "source_url_prefix": "https://m.blog.naver.com/smae13/",
+      "status": "approved"
+    },
+    {
+      "author": "호무드라 자체 번역",
+      "source_url_prefix": "https://github.com/ranchou-dev/",
+      "status": "approved"
+    }
+  ],
+  "translations": []
+}
