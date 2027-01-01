@@ -14,8 +14,8 @@
       "bytes": 770
     },
     "battle.json": {
-      "sha256": "aa8688714a5701e6aaa691bb00faf43570cdb09ae66b4dd45d5035c0d44398a1",
-      "bytes": 1004012
+      "sha256": "c232fc9b652bdda23040084f3480feb32a62425986c9abb427c7a298b9726d4b",
+      "bytes": 1189038
     },
     "bundle.json": {
       "sha256": "2f53455c96aa7117e65912b51c03be3dc56a6b5275f8cc6f358c5e97daf8ec75",
@@ -30,12 +30,12 @@
       "bytes": 3164673
     },
     "en.json": {
-      "sha256": "3ce6c8ae68586f1bb28b1df18776442b793eccb8ec14a88bce65b13685612333",
-      "bytes": 15528021
+      "sha256": "5e0a1d61703c2038c54a531421cac996eb21b0b60fe7b36b6308a00a3aca0a0e",
+      "bytes": 15528362
     },
     "pack.sqlite3": {
-      "sha256": "7d9f986f5063a9c271a44ba439907562a8f66f0740fb74edd1df10fb7502b3ed",
-      "bytes": 38379520
+      "sha256": "11344ef3fea4a0b1ef3a625756b1797b0c8c3a6548d431ba7f2610062faa1309",
+      "bytes": 38395904
     },
     "providers.ephemeral.json": {
       "sha256": "e0c4a158b461c2569875e286f2f1b03ada54f5cad4bd77a26df33fcd7c8ad0d2",
