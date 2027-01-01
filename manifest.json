@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source_credit": "Exedra Wiki",
   "source_url": "https://exedra.wiki/",
-  "revision": "public-2026-12-31-5c161f22",
-  "official_images_sha256": "383642396201495edb39f4895d8a57e6f6ed15e2277c2f3f36cce1f2ac7c3633",
+  "revision": "public-2027-01-01-a8ec4c1d",
+  "official_images_sha256": "072d1fe5d4aa9802e09baea7a90689b535b30ea9f27aa86e2a0fbd7d0501d9c6",
   "files": {
     "README.md": {
       "sha256": "a25287f647fa3ce369819a347d9c0327e860e485ad964d7cea0a582c22c8ccf3",
@@ -14,28 +14,28 @@
       "bytes": 770
     },
     "battle.json": {
-      "sha256": "a33c4ab2a73e7835fa87195cb5788c52ba02834171458ef8f842b604a187c9f7",
-      "bytes": 999851
+      "sha256": "aa8688714a5701e6aaa691bb00faf43570cdb09ae66b4dd45d5035c0d44398a1",
+      "bytes": 1004012
     },
     "bundle.json": {
-      "sha256": "6a1abf1a00b9309feba2e70993307d434c6beb3ce963a95481b74a3bdce24826",
-      "bytes": 48696568
+      "sha256": "2f53455c96aa7117e65912b51c03be3dc56a6b5275f8cc6f358c5e97daf8ec75",
+      "bytes": 48696390
     },
     "bundle.sha256": {
-      "sha256": "db20456af1fedf0fd11f43d4475b1eeb89c3d99284fda1e438497fc397774188",
+      "sha256": "c1cac97ad3f585b674346cd8e77e1c868f665ea4e229befe02d47299b6c91d36",
       "bytes": 79
     },
     "catalog.json": {
-      "sha256": "f355d4d82ba735d25f0573e9ba7224c71dd42cadc741ba4b0ae2913bd81cf594",
-      "bytes": 3050636
+      "sha256": "069a09113b2bd32f69ac056842792b2a5317a081230898ef2df153849ed2b7ec",
+      "bytes": 3164673
     },
     "en.json": {
-      "sha256": "cdcb4193445e68ae11cb5869312d33317250a51703dc201100e4318e5952be5d",
-      "bytes": 15519549
+      "sha256": "3ce6c8ae68586f1bb28b1df18776442b793eccb8ec14a88bce65b13685612333",
+      "bytes": 15528021
     },
     "pack.sqlite3": {
-      "sha256": "7708710e1407c131aa45ab93861d649f265caa3e84a628cbca9611e8a822f1e7",
-      "bytes": 38375424
+      "sha256": "7d9f986f5063a9c271a44ba439907562a8f66f0740fb74edd1df10fb7502b3ed",
+      "bytes": 38379520
     },
     "providers.ephemeral.json": {
       "sha256": "e0c4a158b461c2569875e286f2f1b03ada54f5cad4bd77a26df33fcd7c8ad0d2",
