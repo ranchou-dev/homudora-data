@@ -3,7 +3,7 @@
   "source_credit": "Exedra Wiki",
   "source_url": "https://exedra.wiki/",
   "revision": "public-2027-01-01-a8ec4c1d",
-  "official_images_sha256": "072d1fe5d4aa9802e09baea7a90689b535b30ea9f27aa86e2a0fbd7d0501d9c6",
+  "official_images_sha256": "a83111a437331cabe4481b760dceb3fd8a5a1ff4ff4bea3106fd59e567cfaa58",
   "files": {
     "README.md": {
       "sha256": "a25287f647fa3ce369819a347d9c0327e860e485ad964d7cea0a582c22c8ccf3",
@@ -14,8 +14,8 @@
       "bytes": 770
     },
     "battle.json": {
-      "sha256": "c232fc9b652bdda23040084f3480feb32a62425986c9abb427c7a298b9726d4b",
-      "bytes": 1189038
+      "sha256": "a8e5519a8ec3ccdfef94ac642efc0a6de767f9dfa349e949ac955c07db455a8d",
+      "bytes": 3288110
     },
     "bundle.json": {
       "sha256": "2f53455c96aa7117e65912b51c03be3dc56a6b5275f8cc6f358c5e97daf8ec75",
@@ -26,7 +26,7 @@
       "bytes": 79
     },
     "catalog.json": {
-      "sha256": "069a09113b2bd32f69ac056842792b2a5317a081230898ef2df153849ed2b7ec",
+      "sha256": "fef50ae93aed5cdc69c39e4ae92f98bb99a31d090df1d9cf061f12e1c71a8ad6",
       "bytes": 3164673
     },
     "en.json": {
@@ -34,8 +34,8 @@
       "bytes": 15528362
     },
     "pack.sqlite3": {
-      "sha256": "11344ef3fea4a0b1ef3a625756b1797b0c8c3a6548d431ba7f2610062faa1309",
-      "bytes": 38395904
+      "sha256": "462eb5783c73be05e48cc523ae42c9d5701c2fd9fe2dd7303b69df574c30b3a0",
+      "bytes": 38391808
     },
     "providers.ephemeral.json": {
       "sha256": "e0c4a158b461c2569875e286f2f1b03ada54f5cad4bd77a26df33fcd7c8ad0d2",
